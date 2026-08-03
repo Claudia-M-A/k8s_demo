@@ -31,7 +31,7 @@ jobs:
     - name: Build and Push Docker Image
       uses: mr-smithers-excellent/docker-build-push-action@v6
       with:
-          image: learnkubernetesnow/docker-jenkins-integration-sample:latest
+          image: learnkubernetesnow/docker-jenkins-integration-sample
           registry: docker.io
           username: ${{ secrets.DOCKER_USERNAME}}
           password: ${{ secrets.DOCKER_PASSWORD}}
